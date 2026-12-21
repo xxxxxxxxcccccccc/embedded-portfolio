@@ -1,0 +1,28 @@
+# 编译与调试产物
+*.o
+*.d
+*.axf
+*.bin
+*.hex
+*.elf
+*.map
+*.lst
+*.crf
+*.lnp
+*.htm
+*.bak
+*.log
+*.uvoptx
+*.uvguix.*
+obj/
+RTE/
+Backups/
+__pycache__/
+*.pyc
+
+# 个人与本地数据
+*.csv
+.local/
+.vscode/
+.DS_Store
+Thumbs.db
